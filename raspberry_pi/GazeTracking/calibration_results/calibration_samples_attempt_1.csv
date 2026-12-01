@@ -1,0 +1,7 @@
+gaze_direction,eye,sample_index,pupil_x,pupil_y
+left,left,0,233.0,168.0
+left,left,1,241.0,162.0
+left,left,2,224.0,162.0
+left,right,0,389.0,149.0
+left,right,1,409.0,147.0
+left,right,2,409.0,146.0
